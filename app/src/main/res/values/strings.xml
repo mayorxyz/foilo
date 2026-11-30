@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">Folio</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_browse">Browse</string>
+    <string name="nav_clean">Clean</string>
+    <string name="nav_vault">Vault</string>
+    <string name="nav_tools">Tools</string>
+
+    <string name="home_subtitle">Internal Storage</string>
+    <string name="total_storage_label">Total Storage</string>
+    <string name="quick_access_label">Quick Access</string>
+    <string name="categories_label">Categories</string>
+    <string name="recent_activity_label">Recent Activity</string>
+    <string name="view_all_label">View All</string>
+    <string name="quick_recent">Recent</string>
+    <string name="quick_starred">Starred</string>
+    <string name="quick_collections">Collections</string>
+    <string name="quick_vault">Vault</string>
+    <string name="quick_trash">Trash</string>
+
+    <string name="cleanup_channel_name">Storage Cleanup Alerts</string>
+    <string name="cleanup_channel_desc">Weekly notifications when reclaimable files or junk exceed your threshold</string>
+    <string name="cleanup_notif_title">Space can be freed in Folio</string>
+    <string name="cleanup_notif_body">Found %1$s of reclaimable junk, duplicates, or old files.</string>
+
+    <string name="usage_access_title">Usage Access Required</string>
+    <string name="usage_access_desc">Grant Usage Access in Android Settings so Folio can identify installed apps you have not opened in 30+ days.</string>
+    <string name="usage_access_button">Open Usage Access Settings</string>
+
+    <string name="biometric_prompt_title">Unlock Safe Vault</string>
+    <string name="biometric_prompt_subtitle">Authenticate with biometrics to unlock your encrypted files</string>
+    <string name="biometric_prompt_negative">Use PIN / Pattern</string>
+
+    <string name="ocr_copy_text">Copy text from image</string>
+    <string name="ocr_no_text">No text detected in this image</string>
+    <string name="ocr_copied">Copied %1$d characters from image</string>
+
+    <string name="pip_enter">Picture-in-Picture</string>
+    <string name="collections_title">Collections</string>
+    <string name="downloads_shortcut">Downloads</string>
+</resources>
